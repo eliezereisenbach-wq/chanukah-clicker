@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src https://huwhpmuerdncwamligbv.supabase.co; base-uri 'none'; form-action 'none'">
+<title>Family Chanukah Game</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="aurora" aria-hidden="true"></div>
+<div class="embers" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<header class="bar" id="bar" hidden>
+  <div class="bar-title">
+    <span id="barMenorah"></span>
+    <span id="barTitle">Family Chanukah Game</span>
+    <span class="badge" id="demoBadge" hidden>Demo – pretend callers</span>
+    <span class="badge badge-warn" id="connBadge" hidden>Reconnecting…</span>
+  </div>
+  <nav class="tabs" aria-label="Sections">
+    <button type="button" class="tab" data-view="game">Game</button>
+    <button type="button" class="tab" data-view="questions">Questions</button>
+    <button type="button" class="tab" data-view="players">Players</button>
+    <button type="button" class="tab" data-view="settings">Settings</button>
+  </nav>
+  <button type="button" class="tab" id="soundBtn">Sound</button>
+  <button type="button" class="ghost" id="pauseBtn" hidden>⏸ Pause</button>
+  <button type="button" class="primary" id="primaryBtn">Start</button>
+</header>
+<main id="stage" class="stage"></main>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+<script src="compat.js"></script>
+<script src="config.js"></script>
+<script src="questions.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
